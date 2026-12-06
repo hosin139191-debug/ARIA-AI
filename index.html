@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="ARIA AI - دستیار هوشمند و اتاق فرماندهی شخصی">
+  <title>ARIA AI | اتاق فرماندهی</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><span>A</span><i></i></div>
+        <div><strong>ARIA <em>AI</em></strong><small>فرماندهی هوشمند</small></div>
+      </div>
+      <div class="side-label">مرکز عملیات</div>
+      <button class="nav-item active" data-panel="overview"><span class="nav-icon">⌂</span> نمای کلی</button>
+      <button class="nav-item" data-panel="projects"><span class="nav-icon">▦</span> پروژه‌های من</button>
+      <button class="nav-item" data-panel="tasks"><span class="nav-icon">✓</span> وظایف</button>
+      <button class="nav-item" data-panel="research"><span class="nav-icon">⌕</span> تحقیق و تحلیل</button>
+      <button class="nav-item" data-panel="code"><span class="nav-icon">⌘</span> برنامه‌نویسی</button>
+      <div class="side-label tools-label">ابزارها</div>
+      <button class="tool-link" data-mode="creative"><span>✧</span> ایده‌پردازی و خلاقیت</button>
+      <button class="tool-link" data-mode="business"><span>◈</span> مدیریت کسب‌وکار</button>
+      <div class="sidebar-bottom">
+        <div class="connection-card">
+          <span class="pulse"></span><div><b>وضعیت سیستم</b><small id="connectionText">در حال بررسی اتصال...</small></div>
+        </div>
+        <button class="profile-button" id="settingsButton">
+          <div class="profile-avatar">A</div><div><b>فرمانده</b><small>تنظیمات آریا</small></div><span class="dots">•••</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="breadcrumb"><span>ARIA</span><i>/</i><b id="pageName">اتاق فرماندهی</b></div>
+        <div class="top-actions">
+          <span class="system-time" id="clock">--:--</span>
+          <button class="icon-button" title="اعلان‌ها">♧</button>
+          <button class="mobile-menu" id="mobileMenu">☰</button>
+        </div>
+      </header>
+
+      <section class="dashboard" id="dashboard">
+        <div class="welcome-row">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> سیستم هوشمند فعال</div>
+            <h1>خوش آمدی، <span>فرمانده.</span></h1>
+            <p>من آریا هستم. آماده‌ام ایده‌ها را به برنامه و برنامه‌ها را به نتیجه تبدیل کنیم.</p>
+          </div>
+          <div class="date-chip"><span class="date-dot"></span><span id="dateLabel">مرکز عملیات شخصی</span></div>
+        </div>
+
+        <div class="hero-grid">
+          <section class="avatar-panel">
+            <div class="panel-topline"><span>هسته هوش مصنوعی</span><span class="live-tag"><i></i> ONLINE</span></div>
+            <div class="avatar-stage" id="avatarStage">
+              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+              <div class="orbit-node node-one"></div><div class="orbit-node node-two"></div>
+              <div class="avatar-glow"></div>
+              <div class="commander" aria-label="تصویر نمادین فرمانده آریا">
+                <div class="back-armor"></div>
+                <div class="shoulder shoulder-left"></div><div class="shoulder shoulder-right"></div>
+                <div class="neck"></div>
+                <div class="helmet">
+                  <div class="helmet-crown"></div><div class="helmet-side"></div>
+                  <div class="face">
+                    <div class="human-side">
+                      <div class="brow"></div><div class="eye"></div><div class="nose"></div><div class="jaw"></div>
+                    </div>
+                    <div class="robot-side">
+                      <div class="robot-plate"></div><div class="robot-eye"></div><div class="robot-lines"></div><div class="robot-jaw"></div>
+                    </div>
+                    <div class="face-seam"></div>
+                  </div>
+                  <div class="helmet-rim"></div>
+                  <div class="ear-piece"></div>
+                </div>
+                <div class="chest-armor"><div class="chest-core"></div><div class="chest-line"></div></div>
+                <div class="collar"></div>
+              </div>
+              <div class="stage-caption"><span class="caption-dot"></span><span id="avatarMood">آماده دریافت فرمان</span></div>
+            </div>
+            <div class="avatar-footer">
+              <div><b>آریا</b><small>فرمانده هوشمند · نسل دوم</small></div>
+              <button class="voice-toggle" id="voiceButton"><span>◖</span> صحبت با آریا</button>
+            </div>
+          </section>
+
+          <section class="right-stack">
+            <div class="mode-panel">
+              <div class="section-heading"><div><span class="eyebrow">PERSONALITY CORE</span><h2>حالت رفتاری</h2></div><span class="tiny-shield">◈</span></div>
+              <div class="mode-switch" role="group" aria-label="انتخاب حالت آریا">
+                <button class="mode-option selected" data-mode="normal"><span>☼</span><b>عادی</b><small>صمیمی و همراه</small></button>
+                <button class="mode-option" data-mode="professional"><span>⌖</span><b>حرفه‌ای</b><small>دقیق و تحلیل‌گر</small></button>
+                <button class="mode-option" data-mode="command"><span>♜</span><b>فرماندهی</b><small>مدیریت و اجرا</small></button>
+              </div>
+              <div class="mode-note"><span class="note-spark">✦</span><span id="modeDescription">در کنار تو هستم؛ بگو از کجا شروع کنیم.</span></div>
+            </div>
+            <div class="quick-panel">
+              <div class="section-heading"><div><span class="eyebrow">QUICK ACCESS</span><h2>دسترسی سریع</h2></div><span class="subtle-link">ابزارهای آریا</span></div>
+              <div class="quick-grid">
+                <button class="quick-card" data-prompt="برای یک موضوع مناسب، تحقیق و تحلیل مرحله‌به‌مرحله انجام بده."><span class="quick-icon cyan">⌕</span><b>تحقیق و تحلیل</b><small>بررسی و نتیجه‌گیری</small></button>
+                <button class="quick-card" data-prompt="برای ایده من یک برنامه اجرایی و زمان‌بندی‌شده طراحی کن."><span class="quick-icon gold">▦</span><b>مدیریت پروژه</b><small>برنامه‌ریزی و پیگیری</small></button>
+                <button class="quick-card" data-prompt="در طراحی و نوشتن کد یک پروژه نرم‌افزاری کمکم کن."><span class="quick-icon purple">{ }</span><b>برنامه‌نویسی</b><small>طراحی و توسعه</small></button>
+                <button class="quick-card" data-prompt="برای کسب‌وکارم یک راهبرد رشد و افزایش فروش پیشنهاد بده."><span class="quick-icon green">◈</span><b>کسب‌وکار</b><small>استراتژی و رشد</small></button>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="lower-grid">
+          <section class="chat-panel">
+            <div class="section-heading chat-heading"><div><span class="eyebrow">SECURE CHANNEL</span><h2>ارتباط با آریا</h2></div><button class="clear-chat" id="clearChat">گفتگوی جدید ↺</button></div>
+            <div class="chat-messages" id="chatMessages">
+              <div class="message aria-message"><div class="message-avatar">A</div><div class="message-body"><div class="message-meta">آریا <span>همین حالا</span></div><p>سلام فرمانده. من آماده‌ام. امروز چه هدفی را دنبال می‌کنیم؟</p></div></div>
+            </div>
+            <form class="composer" id="chatForm">
+              <button class="attach-button" type="button" title="افزودن فایل (به‌زودی)">＋</button>
+              <input id="chatInput" autocomplete="off" placeholder="پیامت را برای آریا بنویس..." aria-label="پیام">
+              <button class="send-button" type="submit" aria-label="ارسال پیام">➤</button>
+            </form>
+            <div class="composer-foot"><span>آریا ممکن است اشتباه کند؛ پاسخ‌های مهم را بررسی کن.</span><span class="secure-label">⌑ ارتباط امن در صورت فعال‌بودن HTTPS</span></div>
+          </section>
+          <section class="status-panel">
+            <div class="section-heading"><div><span class="eyebrow">MISSION CONTROL</span><h2>وضعیت عملیات</h2></div><span class="status-mark">◉</span></div>
+            <div class="status-row"><div class="status-symbol">✧</div><div><b>هسته گفتگو</b><small id="chatStatus">در انتظار تنظیم اتصال</small></div><span class="status-pill pending" id="chatStatusPill">آماده‌سازی</span></div>
+            <div class="status-row"><div class="status-symbol">◌</div><div><b>دستیار صوتی</b><small>وابسته به پشتیبانی مرورگر</small></div><span class="status-pill ready">محلی</span></div>
+            <div class="status-row"><div class="status-symbol">▤</div><div><b>حافظه با اجازه</b><small>ذخیره خودکار غیرفعال</small></div><span class="status-pill ready">کنترل‌شده</span></div>
+            <div class="mission-tip"><span>✦</span><div><b>اصل آریا</b><p>هیچ خاطره پایداری بدون اجازه روشن تو ذخیره نمی‌شود.</p></div></div>
+          </section>
+        </div>
+        <footer class="footer"><span>ARIA AI <b>V2.0</b></span><span>ساخته‌شده برای فکر کردن، ساختن و پیشرفت</span><span>© 2026</span></footer>
+      </section>
+
+      <section class="simple-view hidden" id="simpleView">
+        <div class="simple-icon">◈</div><span class="eyebrow">ARIA WORKSPACE</span><h1 id="simpleTitle">پروژه‌های من</h1>
+        <p id="simpleDescription">این بخش برای توسعه در نسخه‌های بعدی آماده شده است.</p>
+        <button class="primary-button" id="backHome">بازگشت به اتاق فرماندهی</button>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="settingsDialog" class="settings-dialog">
+    <form method="dialog" class="dialog-head"><div><span class="eyebrow">SYSTEM SETTINGS</span><h2>تنظیمات آریا</h2></div><button class="close-dialog" aria-label="بستن">×</button></form>
+    <div class="setting-row"><div><b>حافظه بلندمدت</b><small>در این نسخه چیزی خودکار ذخیره نمی‌شود.</small></div><span class="status-pill ready">فقط با اجازه</span></div>
+    <div class="setting-row"><div><b>صدای پاسخ‌ها</b><small>استفاده از صدای فارسی دستگاه، در صورت پشتیبانی</small></div><label class="toggle"><input type="checkbox" id="speechToggle" checked><span></span></label></div>
+    <div class="setting-row"><div><b>اتصال ابری</b><small id="settingsConnection">وضعیت اتصال در حال بررسی</small></div><span class="status-pill pending" id="settingsPill">بررسی</span></div>
+    <p class="settings-note">برای فعال‌سازی پاسخ‌گویی ابری، مدیر پروژه باید کلید API را فقط در فایل .env سمت سرور وارد کند. کلید را در مرورگر یا چت قرار نده.</p>
+  </dialog>
+  <script src="/app.js"></script>
+</body>
+</html>
